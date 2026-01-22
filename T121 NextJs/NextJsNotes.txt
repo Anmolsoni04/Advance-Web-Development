@@ -1,0 +1,29 @@
+1) NextJs - Framework Of React Js. NextJs is use to develop the projects that will be work on a large scale.
+2) Next js comes with the following features:
+
+i) Full stack solution.
+ii) File based routing.
+iii) Additional Features like- router, from next/navigation.
+iv) Optimized Rendering.
+v) Ease in configuring middleware.
+vi) Create API's easily.
+vii) SEO Friendly.
+
+2) To install next run this command - npx create-next-app@latest.
+3) There is an app folder and page folder in nextjs project.
+4) Next js Done in 2 ways till next - 12 version but not we can do the nextJs in 2 ways:
+Using App router
+Using Page router
+
+*Using App router - Is considered as the best way to work on. but Using Page router is the old way.
+
+5) app/page.js -> This will display on the (/) index page.
+6) app/(anyfolder)/page.js -> This will display on the (/anyfolder/).
+etc.
+This workflow in next js called - File Based Routing.
+
+7) component in Next JS- /component/(component_file_name.jsx) and we can import this in layout.js .
+Note- Always import by placing '@' this means that we are importing something from the root directory.
+eg- import Navbar from "@/component/Navbar"
+
+8) To change the title of the nextjs project, we can do this in app/layout.js
