@@ -1,0 +1,17 @@
+1) In the next js, the code is works on the server side instead of client side.
+2) To work the code on the client side, we have to put "use client" in  the beginning.
+3) Next js is a full-stack library of react.
+4) If any component file (eg-navbar) is the client based file ("use client") and if we import this file in some 
+
+
+If we want to develop a navbar only(as a client component) and intent to use the useState in that. Then, we can embedd this navbar to the server component and we don't need to type ("use client") in that server file.
+
+For example -> If there is any component file called components/Navbar.tsx:
+"use client"
+
+//code
+
+And if there is another file called 'app/page.tsx' and if we do import the navbar here.
+
+//"use client" // (We don't have to type this here for navbar)
+import Navbar from "@/components/Navbar"
